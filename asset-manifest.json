@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/awesome-landing/static/css/main.44899376.css",
+    "main.js": "/awesome-landing/static/js/main.cf390325.js",
+    "index.html": "/awesome-landing/index.html",
+    "main.44899376.css.map": "/awesome-landing/static/css/main.44899376.css.map",
+    "main.cf390325.js.map": "/awesome-landing/static/js/main.cf390325.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.44899376.css",
+    "static/js/main.cf390325.js"
+  ]
+}
